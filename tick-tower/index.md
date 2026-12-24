@@ -4,7 +4,7 @@ title: Tick Tower
 
 # Tick Tower
 
-Steer Tick, a wind-up beetle, up a clock tower full of loose clockwork. Dodge the parts, wind the key, then turn gold and smash your way through five short stages.
+Steer Tick, a wind-up beetle, up a clock tower full of loose clockwork. Dodge the parts, wind the key, then turn gold and smash your way up a tower that never ends.
 
 ## Contact
 
