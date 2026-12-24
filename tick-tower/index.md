@@ -24,7 +24,7 @@ On your phone. Tick Tower has no accounts and doesn't upload your progress. Dele
 
 ### Do I lose my climb if I close the game?
 
-No. Tap **Start Run** to continue from the start of the stage you were on, with your upgrades. A climb belongs to its day, so a new day starts a new one.
+No. Tap **Start Run** to continue from the start of the stage you were on, with your upgrades and items. Your climb waits for you, even if you come back days later. Only the daily challenge changes with a new day.
 
 ### Do I lose my stars if I miss a day?
 
@@ -32,9 +32,9 @@ No. There is no streak to keep, and stars are permanent.
 
 ### Why did an ad play?
 
-A short ad may play after a climb ends, never between stages. Two extras are rewards for watching an ad: **Revive** after a hit, and new cards when you choose an upgrade. Each can be used once per climb.
+A short ad may play after a climb ends, never between stages. Three extras are rewards for watching an ad: **Revive** after a hit, new cards when you choose an upgrade, and double the scrap you earned in a climb. Each can be used once per climb.
 
-### Why don't I see Revive or the new cards?
+### Why don't I see Revive, the new cards or double scrap?
 
 They appear only when an ad is ready, so they are hidden when you're offline. You can keep playing without them.
 
