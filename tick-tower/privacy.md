@@ -4,13 +4,13 @@ title: Tick Tower Privacy Policy
 
 # Tick Tower Privacy Policy
 
-_Last updated: 23 December 2026_
+_Last updated: 24 December 2026_
 
 This policy explains how the game Tick Tower for Android and iPhone handles information. The game has no accounts and no in-app purchases, and we run no server that receives data from it. It does show ads, and the companies that provide those ads collect information from your device.
 
 ## Ads
 
-Tick Tower gets its ads through Yodo1 MAS, a service that chooses each ad from several ad networks. A full-screen ad may appear after a climb. You can also choose to watch an ad to revive Tick or to draw new upgrade cards.
+Tick Tower gets its ads through Yodo1 MAS, a service that chooses each ad from several ad networks. A full-screen ad may appear after a climb. You can also choose to watch an ad to revive Tick, to draw new upgrade cards or to double the scrap of a climb.
 
 ## Information the ad companies collect
 
@@ -54,7 +54,7 @@ Depending on where you live, you may also have the right to see, correct or dele
 
 ## Information the game saves
 
-To keep your progress, the game writes a small file to its private storage on your device. The file contains your smash record, the number of times you cleared the tower, your daily challenge stars and progress, the shells you have unlocked and chosen, and the upgrades of a climb in progress. The game also keeps a count of how many times it has been opened, and it reads your device's date to choose the daily challenge.
+To keep your progress, the game writes a small file to its private storage on your device. The file contains your smash record, the number of times you cleared the tower, your daily challenge stars and progress, the shells you have unlocked and chosen, your scrap and workshop upgrades, and the upgrades of a climb in progress. The game also keeps a count of how many times it has been opened, and it reads your device's date to choose the daily challenge.
 
 If the game crashes, it writes a crash report to the same private storage. The report holds that session's inputs and game events, the saved progress and a technical trace of the error. The game does not send this file or your saved progress to us or to the ad companies.
 
