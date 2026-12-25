@@ -38,6 +38,10 @@ A short ad may play after a climb ends, never between stages. Three extras are r
 
 They appear only when an ad is ready, so they are hidden when you're offline. You can keep playing without them.
 
+### How do I restore Premium on a new iPhone?
+
+Sign in with the Apple Account you bought Premium with. In the game, tap the gear on the start screen, then **Premium → Restore**. You won't be charged again. Your climbs, scrap and shells are saved on the phone, so Restore brings back Premium but not your progress.
+
 ### How do I change my ad privacy choices?
 
 - **Tracking on iPhone:** open the Settings app, then **Privacy & Security → Tracking**, and turn tracking off for Tick Tower.
